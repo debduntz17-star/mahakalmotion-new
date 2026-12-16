@@ -31,8 +31,15 @@ section{padding:56px 20px}
 .btn.ghost{background:transparent;color:var(--em);border:1.5px solid var(--em);box-shadow:none}
 /* header */
 .top{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:rgba(11,16,14,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:10px;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:21px;line-height:1;color:var(--em)}
-.brand img{width:38px;height:38px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:23px;line-height:1;color:var(--ink);letter-spacing:.02em}
+.brand .lg{width:44px;height:44px;flex:none}
+.lg .d1,.lg .d2,.lg .d3,.lg .d4{stroke-dasharray:200;stroke-dashoffset:200;animation:draw 1.8s cubic-bezier(.6,0,.2,1) forwards}
+.lg .d2{animation-delay:.25s}.lg .d3{animation-delay:.55s}.lg .d4{animation-delay:.9s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.lg .sh{animation:lgsh 4s 2s ease-in-out infinite}
+@keyframes lgsh{0%{x:-40px}40%,100%{x:90px}}
+.hero h1 em{background:linear-gradient(100deg,#d4ae5c 0%,#fbe9b4 45%,#d4ae5c 60%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gl 5s linear infinite}
+@keyframes gl{to{background-position:-200% 0}}
 .brand small{display:block;font-family:Manrope;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-top:3px}
 .top .mini{padding:10px 16px;border-radius:999px;background:var(--wa);color:#fff;font-weight:800;font-size:14px}
 /* hero */
@@ -58,12 +65,12 @@ section{padding:56px 20px}
 .hero .btn{opacity:0;animation:fade .8s .7s forwards}
 @keyframes fade{to{opacity:1}}
 /* promise cards */
-.promise{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:22px 20px 8px;margin-top:-1px}
+.promise{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:22px 0 0}
 .promise div{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px}
 .promise b{display:block;font-size:14px;color:var(--em)}
 .promise span{font-size:12.5px;color:var(--muted)}
 /* offer */
-.offer{margin:18px 20px 0;border-radius:var(--r);padding:22px;background:linear-gradient(135deg,#1b3a32,#0f201b);border:1px solid var(--line);color:#fff;position:relative;overflow:hidden}
+.offer{margin:18px 0 0;border-radius:var(--r);padding:22px;background:linear-gradient(135deg,#1b3a32,#0f201b);border:1px solid var(--line);color:#fff;position:relative;overflow:hidden}
 .offer:before{content:"";position:absolute;top:0;left:-60%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(232,205,134,.35),transparent);animation:shine 3.2s infinite}
 @keyframes shine{to{left:130%}}
 .offer .big{font-family:'Cormorant Garamond',serif;font-size:56px;font-weight:700;line-height:.9;color:var(--gold2)}
@@ -153,7 +160,7 @@ footer nav{display:flex;justify-content:center;gap:18px;margin-bottom:10px;font-
 <body>
 <div class="app">
 <header class="top">
-  <a class="brand" href="#"><img src="logo.svg" alt="" width="38" height="38"><span>Mahakal<small>Weddings</small></span></a>
+  <a class="brand" href="#"><svg class="lg" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true"><defs><linearGradient id="lgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbe9b4"/><stop offset=".45" stop-color="#d4ae5c"/><stop offset="1" stop-color="#8f6a22"/></linearGradient><linearGradient id="lgs" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="lgc"><circle cx="32" cy="32" r="30"/></clipPath></defs><circle cx="32" cy="32" r="30" fill="#0e1613"/><g fill="none" stroke="url(#lgg)" stroke-linecap="round" stroke-linejoin="round"><circle class="d1" cx="32" cy="32" r="28" stroke-width="1.3"/><path class="d2" d="M15 52V31a17 17 0 0 1 34 0v21" stroke-width="2"/><path class="d3" d="M22 47V30l10 11 10-11v17" stroke-width="3"/><circle class="d4" cx="28.5" cy="15.5" r="4"/><circle class="d4" cx="35.5" cy="15.5" r="4"/></g><rect class="sh" x="-40" y="0" width="22" height="64" fill="url(#lgs)" clip-path="url(#lgc)" transform="skewX(-18)"/></svg><span>Mahakal<small>Weddings</small></span></a>
   <a class="mini" href="https://wazap.lt/w/qp9pev">Book now</a>
 </header>
 
@@ -164,6 +171,17 @@ footer nav{display:flex;justify-content:center;gap:18px;margin-bottom:10px;font-
     <p>Candid wedding photos, cinematic films, drone shots and premium albums. We shoot weddings and events anywhere in India.</p>
     <a class="btn" href="https://wazap.lt/w/qp9pev"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.3c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>Book on WhatsApp</a>
   </div>
+  <div class="promise">
+  <div class="rv"><b>24x7 customer support</b><span>Message us any time on WhatsApp</span></div>
+  <div class="rv"><b>Always available to deliver</b><span>Photos, films and albums on time</span></div>
+  <div class="rv"><b>10% off first booking</b><span>Ask for the offer on WhatsApp</span></div>
+  <div class="rv"><b>Shoots all across India</b><span>Destination weddings welcome</span></div>
+</div>
+  <div class="offer rv">
+  <div class="big">10% OFF</div>
+  <p>Claim your offer today</p>
+  <a class="btn" href="https://wazap.lt/w/qp9pev"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.3c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>Book on WhatsApp</a>
+</div>
   <div class="media">
     <div class="slides">
     <img src="https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?fm=jpg&q=72&auto=format&fit=crop&w=960&h=1280" alt="Indian wedding couple">
@@ -173,19 +191,6 @@ footer nav{display:flex;justify-content:center;gap:18px;margin-bottom:10px;font-
   <canvas id="petals"></canvas>
   </div>
 </section>
-
-<div class="promise">
-  <div class="rv"><b>24x7 customer support</b><span>Message us any time on WhatsApp</span></div>
-  <div class="rv"><b>Always available to deliver</b><span>Photos, films and albums on time</span></div>
-  <div class="rv"><b>10% off first booking</b><span>Ask for the offer on WhatsApp</span></div>
-  <div class="rv"><b>Shoots all across India</b><span>Destination weddings welcome</span></div>
-</div>
-
-<div class="offer rv">
-  <div class="big">10% OFF</div>
-  <p>Claim your offer today</p>
-  <a class="btn" href="https://wazap.lt/w/qp9pev"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.3c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>Book on WhatsApp</a>
-</div>
 
 <div class="marq"><div class="t"><span>Weddings</span><span>Events</span><span>Drone</span><span>Albums</span><span>Weddings</span><span>Events</span><span>Drone</span><span>Albums</span><span>Weddings</span><span>Events</span><span>Drone</span><span>Albums</span><span>Weddings</span><span>Events</span><span>Drone</span><span>Albums</span></div></div>
 
