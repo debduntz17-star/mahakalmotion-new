@@ -6,17 +6,17 @@
 <title>Mahakal Weddings | Wedding, Event &amp; Drone Photography Across India</title>
 <meta name="description" content="Candid wedding photos, cinematic films, drone shots and premium albums. We shoot weddings and events anywhere in India.">
 <link rel="canonical" href="https://__DOMAIN__/">
-<meta name="theme-color" content="#0f3d33">
+<meta name="theme-color" content="#0b100e">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6efe2;--paper:#fffaf1;--ink:#1d1a16;--muted:#6b6358;--em:#0f3d33;--em2:#14574a;--gold:#c9a14a;--gold2:#e8cd86;--line:rgba(29,26,22,.12);--wa:#1faa59;--wa2:#178a48;--r:20px}
+:root{--bg:#0b100e;--paper:#131b18;--ink:#f3ede1;--muted:#a9a395;--em:#e9d29a;--em2:#d4ae5c;--deep:#16302a;--gold:#d4ae5c;--gold2:#ecd28f;--line:rgba(236,210,143,.16);--wa:#1faa59;--wa2:#178a48;--r:20px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:#e9e0cf;color:var(--ink);font-family:Manrope,system-ui,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
-.app{max-width:480px;margin:0 auto;background:var(--bg);min-height:100dvh;overflow-x:hidden;position:relative;box-shadow:0 0 60px rgba(0,0,0,.12)}
+body{background:#050807;color:var(--ink);font-family:Manrope,system-ui,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.app{max-width:480px;margin:0 auto;background:var(--bg);min-height:100dvh;overflow-x:hidden;position:relative;box-shadow:0 0 80px rgba(212,174,92,.08)}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 .serif{font-family:'Cormorant Garamond',Georgia,serif}
@@ -30,30 +30,31 @@ section{padding:56px 20px}
 .btn svg{width:20px;height:20px;flex:none}
 .btn.ghost{background:transparent;color:var(--em);border:1.5px solid var(--em);box-shadow:none}
 /* header */
-.top{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:rgba(246,239,226,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:rgba(11,16,14,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:10px;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:21px;line-height:1;color:var(--em)}
 .brand img{width:38px;height:38px}
 .brand small{display:block;font-family:Manrope;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-top:3px}
 .top .mini{padding:10px 16px;border-radius:999px;background:var(--wa);color:#fff;font-weight:800;font-size:14px}
 /* hero */
-.hero{position:relative;height:640px;overflow:hidden;color:#fff;padding:0}
+.hero{position:relative;color:var(--ink);padding:30px 20px 10px;background:radial-gradient(120% 70% at 50% 0%,rgba(212,174,92,.16),transparent 60%)}
+.hero .media{position:relative;height:420px;border-radius:24px;overflow:hidden;margin-top:22px;border:1px solid var(--line)}
 .hero .slides{position:absolute;inset:0}
 .hero .slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:kb 18s infinite}
 .hero .slides img:nth-child(2){animation-delay:6s}
 .hero .slides img:nth-child(3){animation-delay:12s}
 @keyframes kb{0%{opacity:0;transform:scale(1.15)}6%{opacity:1}33%{opacity:1}40%{opacity:0;transform:scale(1)}100%{opacity:0}}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,61,51,.25) 0%,rgba(15,61,51,.1) 35%,rgba(10,30,25,.88) 100%)}
+.hero .media:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(5,8,7,.6));z-index:1}
 .hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
-.hero .in{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:0 20px 28px}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(6px);font-size:12px;font-weight:700;letter-spacing:.04em}
+.hero .in{position:relative;z-index:3}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:rgba(212,174,92,.1);border:1px solid var(--line);color:var(--gold2);font-size:12px;font-weight:700;letter-spacing:.04em}
 .pill i{width:7px;height:7px;border-radius:50%;background:var(--gold2);box-shadow:0 0 0 0 rgba(232,205,134,.7);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(232,205,134,0)}100%{box-shadow:0 0 0 0 rgba(232,205,134,0)}}
-.hero h1{font-size:54px;margin:14px 0 10px}
+.hero h1{font-size:52px;margin:16px 0 12px;color:var(--ink)}
 .hero h1 span{display:block;overflow:hidden}
 .hero h1 span b{display:inline-block;font-weight:700;transform:translateY(110%);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
 .hero h1 span:nth-child(2) b{animation-delay:.18s}
 @keyframes up{to{transform:none}}
-.hero p{font-size:15px;color:rgba(255,255,255,.86);max-width:36ch;margin-bottom:18px;opacity:0;animation:fade .8s .5s forwards}
+.hero p{font-size:15px;color:var(--muted);max-width:36ch;margin-bottom:18px;opacity:0;animation:fade .8s .5s forwards}
 .hero .btn{opacity:0;animation:fade .8s .7s forwards}
 @keyframes fade{to{opacity:1}}
 /* promise cards */
@@ -62,7 +63,7 @@ section{padding:56px 20px}
 .promise b{display:block;font-size:14px;color:var(--em)}
 .promise span{font-size:12.5px;color:var(--muted)}
 /* offer */
-.offer{margin:18px 20px 0;border-radius:var(--r);padding:22px;background:var(--em);color:#fff;position:relative;overflow:hidden}
+.offer{margin:18px 20px 0;border-radius:var(--r);padding:22px;background:linear-gradient(135deg,#1b3a32,#0f201b);border:1px solid var(--line);color:#fff;position:relative;overflow:hidden}
 .offer:before{content:"";position:absolute;top:0;left:-60%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(232,205,134,.35),transparent);animation:shine 3.2s infinite}
 @keyframes shine{to{left:130%}}
 .offer .big{font-family:'Cormorant Garamond',serif;font-size:56px;font-weight:700;line-height:.9;color:var(--gold2)}
@@ -91,7 +92,7 @@ section{padding:56px 20px}
 .svc i{position:absolute;top:10px;right:10px;z-index:2;width:30px;height:30px;border-radius:50%;background:var(--wa);display:grid;place-items:center}
 .svc i svg{width:16px;height:16px;color:#fff}
 /* drone */
-.drone{background:var(--em);color:#fff;border-radius:28px;margin:0 12px;padding:30px 20px;position:relative;overflow:hidden}
+.drone{background:linear-gradient(160deg,#173a31,#0d1a16);border:1px solid var(--line);color:#fff;border-radius:28px;margin:0 12px;padding:30px 20px;position:relative;overflow:hidden}
 .drone .kick{color:var(--gold2)}
 .drone .pic{border-radius:18px;overflow:hidden;margin:16px 0;position:relative}
 .drone .pic img{width:100%;height:300px;object-fit:cover;animation:float 7s ease-in-out infinite}
@@ -110,7 +111,7 @@ section{padding:56px 20px}
 /* packages */
 .pk{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:22px;margin-top:14px;position:relative}
 .pk.hot{border:2px solid var(--gold);box-shadow:0 18px 40px -22px rgba(201,161,74,.8)}
-.pk .tag{position:absolute;top:-12px;right:18px;background:var(--gold);color:var(--em);font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.pk .tag{position:absolute;top:-12px;right:18px;background:var(--gold);color:#0b100e;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
 .pk h3{font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--em)}
 .pk .pr{font-size:13px;color:var(--muted);margin:2px 0 12px}
 .pk .pr b{font-size:28px;color:var(--ink);font-weight:800}
@@ -122,7 +123,7 @@ section{padding:56px 20px}
 .steps{margin-top:16px;position:relative}
 .steps:before{content:"";position:absolute;left:19px;top:10px;bottom:10px;width:2px;background:linear-gradient(var(--gold),var(--em2))}
 .step{display:flex;gap:14px;padding:12px 0;position:relative}
-.step i{flex:none;width:40px;height:40px;border-radius:50%;background:var(--em);color:var(--gold2);display:grid;place-items:center;font-style:normal;font-weight:800;font-family:'Cormorant Garamond',serif;font-size:20px;z-index:1}
+.step i{flex:none;width:40px;height:40px;border-radius:50%;background:var(--deep);border:1px solid var(--line);color:var(--gold2);display:grid;place-items:center;font-style:normal;font-weight:800;font-family:'Cormorant Garamond',serif;font-size:20px;z-index:1}
 .step b{display:block;color:var(--em)}
 .step span{font-size:14px;color:var(--muted)}
 .kit{display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:12px;margin-top:20px}
@@ -130,7 +131,7 @@ section{padding:56px 20px}
 .kit b{display:block;color:var(--em);font-size:15px}
 .kit span{font-size:13px;color:var(--muted)}
 /* cta */
-.cta{margin:0 12px;border-radius:28px;padding:34px 22px;text-align:center;background:radial-gradient(120% 100% at 50% 0%,#1a5a4b 0%,var(--em) 70%);color:#fff}
+.cta{margin:0 12px;border-radius:28px;padding:34px 22px;text-align:center;background:radial-gradient(120% 100% at 50% 0%,#24584a 0%,#0f201b 75%);border:1px solid var(--line);color:#fff}
 .cta h2{color:#fff}
 .cta p{color:rgba(255,255,255,.8);margin-bottom:18px}
 /* policies */
@@ -157,17 +158,19 @@ footer nav{display:flex;justify-content:center;gap:18px;margin-bottom:10px;font-
 </header>
 
 <section class="hero">
-  <div class="slides">
-    <img src="https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?fm=jpg&q=72&auto=format&fit=crop&w=960&h=1280" alt="Indian wedding couple">
-    <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?fm=jpg&q=72&auto=format&fit=crop&w=960&h=1280" alt="Wedding moment">
-    <img src="https://images.unsplash.com/photo-1595407753234-0882f1e77954?fm=jpg&q=72&auto=format&fit=crop&w=960&h=1280" alt="Wedding photography">
-  </div>
-  <canvas id="petals"></canvas>
   <div class="in">
     <span class="pill"><i></i>Wedding, event &amp; drone studio · Pan India</span>
     <h1><span><b>Your big day.</b></span><span><b><em>Shot like a film.</em></b></span></h1>
     <p>Candid wedding photos, cinematic films, drone shots and premium albums. We shoot weddings and events anywhere in India.</p>
     <a class="btn" href="https://wazap.lt/w/qp9pev"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.3c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>Book on WhatsApp</a>
+  </div>
+  <div class="media">
+    <div class="slides">
+    <img src="https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?fm=jpg&q=72&auto=format&fit=crop&w=960&h=1280" alt="Indian wedding couple">
+    <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?fm=jpg&q=72&auto=format&fit=crop&w=960&h=1280" alt="Wedding moment">
+    <img src="https://images.unsplash.com/photo-1595407753234-0882f1e77954?fm=jpg&q=72&auto=format&fit=crop&w=960&h=1280" alt="Wedding photography">
+  </div>
+  <canvas id="petals"></canvas>
   </div>
 </section>
 
